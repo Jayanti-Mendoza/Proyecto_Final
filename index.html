@@ -1,0 +1,297 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+<script src="https://code.jquery.com/jquery-4.0.0.js"></script>
+<script src="responsiveslides.min.js"></script>
+<script src="https://cdn.jsdelivr.net/npm/@fancyapps/ui@6.1/dist/fancybox/fancybox.umd.js"></script>
+<script src="https://cdnjs.cloudflare.com/ajax/libs/wow/1.1.2/wow.min.js"></script>
+
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/animate.css/4.1.1/animate.min.css">
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/@fancyapps/ui@6.1/dist/fancybox/fancybox.css" />
+
+<link rel="stylesheet" href="estilos.css">
+<link rel="stylesheet" href="movil.css">
+</head>
+<body>
+    <!-- Sección de mnu -->
+     <header class="cabecera ancho">
+        <div class="marco_sitio cabecera_fila">
+            <figure class="marca_logo wow animate__animated animate__fadeInLeft">
+                <a href="#inicio">
+                    <img src="imagenes/logo.png" alt="Logo PROFIT">
+                </a>
+            </figure>
+
+            <button type="button" class="boton_hamburguesa">
+                <i class="fas fa-bars"></i>
+            </button>
+
+            <nav class="barra_nav wow animate__animated animate__fadeInDown">
+                <ul>
+                    <li><a href="#Inicio">Inicio</a></li>
+                    <li><a href="#Servicios">Servicios</a></li>
+                    <li><a href="#Proyectos"> Proyectos</a></li>
+                    <li><a href="#Valores">Valores de la empresa
+                    </a></li>
+                    <li><a href="#Ejemplos">Modelos casa</a></li>
+                    <li><a href="#Casas">Casas</a></li>
+                    <li><a href="#Contacto">Contacto</a></li>
+                </ul>
+            </nav>
+        </div>
+    </header>
+    <!-- Sección de redes sociales -->
+    <section class="redes ancho" id="Inicio">
+        <div class="margen">
+            <p><a href="#"><i class="fa-solid fa-location-dot"></i></a>Nos ubicamos en Av 60</p>
+        </div>
+                 <div class="margen">
+                    <a href="#"><i class="fa-brands fa-square-facebook"></i></a>
+                    <a href="#"><i class="fa-brands fa-instagram"></i></a>
+                    <a href="#"><i class="fa-brands fa-square-x-twitter"></i></a>
+                    <a href="#"><i class="fa-brands fa-linkedin"></i></a>
+                    </div>
+                </section>
+       <section class="caja_banner ancho">
+    <img src="imagenes/image_fondo.png" alt="Constructora" class="img_banner">
+
+
+    <div class="texto_banner">
+        <p class="subtitulo_banner">— Construimos tu futuro</p>
+        <h1>Un Gran Proyecto<br>Para Ti</h1>
+        <p class="parrafo_banner">Desarrollamos obras residenciales, comerciales e industriales con los más altos estándares de calidad y seguridad.</p>
+
+        <div class="botones_banner">
+            <a href="#servicios" class="btn_naranja">Cotizar Proyecto</a>
+            <a href="#modal" id="abrir_modal" class="btn_naranja">Ver obras</a>
+        </div>
+        </div>
+</section>
+
+<!-- Modal  -->
+<section id="modal" class="capa_modal margen centrar">
+    <div class="caja_modal" id="Proyectos">
+        <a id="cerrar_modal" class="boton_cerrar" href="#inicio">Cerrar</a>
+        <h2>Conoce Nuestras obras</h2>
+        <div class="marco_video margen">
+           <iframe width="560" height="315" src="https://www.youtube.com/embed/XF_65VaJDrk?si=LOZkwWy8bu8XHJb0" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
+        </div>
+    </div>
+
+</section>
+<h2 class="margen centrar ancho wow animate__animated animate__fadeInLeft" id="Servicios">Servicios</h2>
+    <section class="portada_slider ancho">
+    <ul class="rslides" id="slider4">
+        <li>
+            <img src="imagenes/servicio1.png" alt="Servicio 1">
+            <div class="texto_slide">
+                <p class="subtitulo_slide">— Servicio 01</p>
+                <h2>Construcción Residencial</h2>
+                <p>Edificación de viviendas modernas con cimentación reforzada.</p>
+            </div>
+        </li>
+        <li>
+            <img src="imagenes/servicio2.png" alt="Servicio 2">
+            <div class="texto_slide">
+                <p class="subtitulo_slide">— Servicio 02</p>
+                <h2>Obra Comercial</h2>
+                <p>Locales, plazas y oficinas entregados en tiempo y forma.</p>
+            </div>
+        </li>
+        <li>
+            <img src="imagenes/servicio3.png" alt="Servicio 3">
+            <div class="texto_slide">
+                <p class="subtitulo_slide">— Servicio 03</p>
+                <h2>Naves Industriales</h2>
+                <p>Estructuras metálicas y pisos industriales de alta resistencia.</p>
+            </div>
+        </li>
+        <li>
+            <img src="imagenes/servicio4.png" alt="Servicio 4">
+            <div class="texto_slide">
+                <p class="subtitulo_slide">— Servicio 04</p>
+                <h2>Remodelación</h2>
+                <p>Renovación estructural y acabados modernos para tus espacios.</p>
+            </div>
+        </li>
+        <li>
+            <img src="imagenes/servicio5.png" alt="Servicio 5">
+            <div class="texto_slide">
+                <p class="subtitulo_slide">— Servicio 05</p>
+                <h2>Supervisión de Obra</h2>
+                <p>Planeación técnica, presupuesto y control en cada etapa.</p>
+            </div>
+        </li>
+    </ul>
+</section>
+    <!-- Acordeón -->
+<section id="Valores" class="caja_acordeon">
+    <h2 class="margen centrar ancho  wow animate__animated animate__fadeInLeft">Valores</h2>
+
+    <div class="acordeon_titulo ancho">
+        <h2>Valores</h2>
+        <i class="icono fa-solid fa-circle-arrow-down"></i>
+    </div>
+    <article class="acordeon_contenido ancho">
+        <p>En nuestra constructora nos guiamos por la seguridad, protegiendo la integridad física de nuestro equipo en cada obra; la calidad y excelencia, entregando estructuras duraderas y bien ejecutadas; la integridad y transparencia, actuando con honestidad en presupuestos, materiales y plazos; el compromiso, cumpliendo nuestra palabra con clientes y proveedores; el trabajo en equipo, valorando el esfuerzo y respeto mutuo entre cada colaborador; y la sostenibilidad, construyendo de forma responsable con el entorno y la comunidad.</p>
+    </article>
+
+    <div class="acordeon_titulo ancho">
+        <h2>Misión</h2>
+        <i class="icono fa-solid fa-circle-arrow-down"></i>
+    </div>
+    <article class="acordeon_contenido ancho">
+        <p>Construir espacios seguros, funcionales y duraderos mediante soluciones de ingeniería eficientes y materiales de alta calidad, superando las expectativas de nuestros clientes con compromiso, transparencia y cumplimiento puntual, mientras impulsamos el desarrollo sostenible y el bienestar de nuestra comunidad.</p>
+    </article>
+
+    <div class="acordeon_titulo ancho">
+        <h2>Visión</h2>
+        <i class="icono fa-solid fa-circle-arrow-down"></i>
+    </div>
+    <article class="acordeon_contenido ancho">
+        <p>Ser una constructora líder y referente en el desarrollo de infraestructura y espacios innovadores, reconocida por transformar el entorno mediante la excelencia operativa, la seguridad y el uso de tecnologías sostenibles. Aspiramos a edificar proyectos de alto impacto que impulsen el crecimiento urbano, superen las expectativas de nuestros clientes y mejoren la calidad de vida de las comunidades, consolidándonos como sinónimo de confianza, integridad y solidez en el sector.</p>
+    </article>
+</section>
+<!--Carrusel con coso Fancybox-->
+<div id="Ejemplos">
+    <h2 class="margen centrar ancho wow animate__animated animate__fadeInLeft">Casas</h2>
+    <section id="carousel">
+        <div id="slide-container">
+            <article class="slide equipo-tarjeta">
+                <h2>Modelo 1</h2>
+                <br>
+                <a data-fancybox="gallery" data-src="imagenes/casa1.png" data-caption="Modelo 1 — La Casa del Rincón: ideal para una vivienda tranquila, íntima y alejada del ruido diario.">
+                    <img src="imagenes/casa1.png" alt="Casa1">
+                </a>
+                <p>La Casa del Rincón</p>
+                <p>ideal para una vivienda tranquila, íntima y alejada del ruido diario.</p>
+                <br>
+            </article>
+
+            <article class="slide equipo-tarjeta">
+                <h2>Modelo 2</h2>
+                <br>
+                <a data-fancybox="gallery" data-src="imagenes/casa2.png" data-caption="Modelo 2 — Refugio de Paz: pensada para desconectar, descansar y disfrutar de tardes sin prisas.">
+                    <img src="imagenes/casa2.png" alt="Casa2">
+                </a>
+                <p>Refugio de Paz</p>
+                <p>pensada para desconectar, descansar y disfrutar de tardes sin prisas.</p>
+                <br>
+            </article>
+
+            <article class="slide equipo-tarjeta">
+                <h2>Modelo 3</h2>
+                <br>
+                <a data-fancybox="gallery" data-src="imagenes/casa3.png" data-caption="Modelo 3 — El Nido: perfecta para una casa pequeña, cálida y con un ambiente muy familiar.">
+                    <img src="imagenes/casa3.png" alt="Casa3">
+                </a>
+                <p>El Nido</p>
+                <p>perfecta para una casa pequeña, cálida y con un ambiente muy familiar.</p>
+                <br>
+            </article>
+
+            <article class="slide equipo-tarjeta">
+                <h2>Modelo 4</h2>
+                <br>
+                <a data-fancybox="gallery" data-src="imagenes/casa4.png" data-caption="Modelo 4 — Villa Luz: funciona muy bien en casas amplias, luminosas y con ventanales grandes.">
+                    <img src="imagenes/casa4.png" alt="Casa4">
+                </a>
+                <p>Villa Luz</p>
+                <p>funciona muy bien en casas amplias, luminosas y con ventanales grandes.</p>
+                <br>
+            </article>
+        </div>
+
+        <!-- flechas de navegacion -->
+        <div class="slide-buttons">
+            <a href="#Ejemplos" id="back-button" class="arrow">
+                <i class="fa-solid fa-chevron-left"></i>
+            </a>
+            <a href="#Ejemplos" id="forward-button" class="arrow">
+                <i class="fa-solid fa-chevron-right"></i>
+            </a>
+        </div>
+
+        <!-- indicador de posicion -->
+        <div class="slide-indicators">
+            <a href="#Ejemplos" class="slide-indicator active"></a>
+            <a href="#Ejemplos" class="slide-indicator"></a>
+            <a href="#Ejemplos" class="slide-indicator"></a>
+            <a href="#Ejemplos" class="slide-indicator"></a>
+        </div>
+    </section>
+</div>
+</div>
+<!--Grid con forma de imagen -->
+<section class="ancho margen" id="Casas">
+    <h2 class="margen centrar ancho wow animate__animated animate__fadeInLeft">Casas disponibles para entrega inmediata</h2>
+    <br>
+    <div class="grid_casas">
+        <a data-fancybox="gallery" data-src="imagenes/casa1.png">
+            <img src="imagenes/casa1.png" alt="Casa1" class="circulo">
+        </a>
+        <a data-fancybox="gallery" data-src="imagenes/casa2.png">
+            <img src="imagenes/casa2.png" alt="Casa2" class="circulo">
+        </a>
+        <a data-fancybox="gallery" data-src="imagenes/casa3.png">
+            <img src="imagenes/casa3.png" alt="Casa3" class="circulo">
+        </a>
+        <a data-fancybox="gallery" data-src="imagenes/casa4.png">
+            <img src="imagenes/casa4.png" alt="Casa4" class="circulo">
+        </a>
+        <a data-fancybox="gallery" data-src="imagenes/casa5.png">
+            <img src="imagenes/casa5.png" alt="Casa5" class="circulo">
+        </a>
+        <a data-fancybox="gallery" data-src="imagenes/casa6.png">
+            <img src="imagenes/casa6.png" alt="Casa6" class="circulo">
+        </a>
+    </div>
+</section>
+<section class="margen ancho" id="Contacto">
+     <h2 class="wow animate__animated animate__fadeInLeft centrar">Contacto</h2>
+
+    <form action="#" class="formulario-pasos centrar">
+
+
+            <div class="campo-formulario">
+                <label>Nombre completo</label>
+                <input type="text" name="titular_nombre" required>
+            </div>
+
+            <div class="campo-formulario">
+                <label>Teléfono de Contacto:</label>
+                <input type="text" name="titular_telefono" required>
+            </div>
+
+            <div class="campo-formulario">
+                <label></label>
+                <button type="submit" class="boton-servicio">Subir datos</button>
+            </div>
+            </form>
+</section>
+
+<!--Flecha subir-->
+<a href="#inicio" id="btn_subir" class="btn_subir" aria-label="Subir al inicio">
+    <i class="fa-solid fa-arrow-up"></i>
+</a>
+
+<footer class="redes ancho margen">
+   <h3 o wow animate__animated animate__fadeInLeft>Esperamos que tu proxima inversion sea con nosotros</h3>
+   <div class="margen">
+                    <a href="#"><i class="fa-brands fa-square-facebook"></i></a>
+                    <a href="#"><i class="fa-brands fa-instagram"></i></a>
+                    <a href="#"><i class="fa-brands fa-square-x-twitter"></i></a>
+                    <a href="#"><i class="fa-brands fa-linkedin"></i></a>
+                    </div>
+                </section>
+</footer>
+
+
+<script src="function.js"></script>
+</script>
+</body>
+</html>
